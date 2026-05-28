@@ -1,2 +1,2 @@
-const b = ''
-console.log(b)
+const a = ''
+console.log(a)
